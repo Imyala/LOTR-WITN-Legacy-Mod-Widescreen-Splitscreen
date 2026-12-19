@@ -2,7 +2,7 @@
 # ============================================================
 #  War in the North - Widescreen Mod
 #  Author:  Imyala
-#  Version: 1.9.4
+#  Version: 1.9.5
 #  Home:    https://github.com/Imyala/LOTR-WITN-Legacy-Mod-Widescreen-Splitscreen
 #  Licensed under MIT. Copyright (c) 2026 Imyala.
 #  Keep this header intact in forks and redistributions.
@@ -43,7 +43,7 @@ __license__ = 'MIT'
 __credits__ = ['Imyala']
 import argparse, hashlib, os, re, shutil, struct
 
-VERSION = '1.9.4'
+VERSION = '1.9.5'
 
 
 def parse_res(text):
